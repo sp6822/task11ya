@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mainLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp">
+
+    <Button
+        android:id="@+id/btnDialog1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Message Only"
+        android:layout_marginBottom="10dp"/>
+
+    <Button
+        android:id="@+id/btnDialog2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Message With Icon"
+        android:layout_marginBottom="10dp"/>
+
+    <Button
+        android:id="@+id/btnDialog3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Message With Close"
+        android:layout_marginBottom="10dp"/>
+
+    <Button
+        android:id="@+id/btnDialog4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Random Color Dialog"
+        android:layout_marginBottom="10dp"/>
+
+    <Button
+        android:id="@+id/btnDialog5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Advanced Color Dialog" />
+
+</LinearLayout>
