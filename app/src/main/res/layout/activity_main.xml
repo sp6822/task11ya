@@ -1,44 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:id="@+id/mainLayout"
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:gravity="center"
-    android:padding="20dp">
+    android:padding="16dp">
 
-    <Button
-        android:id="@+id/btnDialog1"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Message Only"
-        android:layout_marginBottom="10dp"/>
+    <Button android:id="@+id/btn1" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="1. Message Only" app:layout_constraintTop_toTopOf="parent" />
 
-    <Button
-        android:id="@+id/btnDialog2"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Message With Icon"
-        android:layout_marginBottom="10dp"/>
+    <Button android:id="@+id/btn2" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="2. Message + Icon" app:layout_constraintTop_toBottomOf="@id/btn1" />
 
-    <Button
-        android:id="@+id/btnDialog3"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Message With Close"
-        android:layout_marginBottom="10dp"/>
+    <Button android:id="@+id/btn3" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="3. Icon + Close" app:layout_constraintTop_toBottomOf="@id/btn2" />
 
-    <Button
-        android:id="@+id/btnDialog4"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Random Color Dialog"
-        android:layout_marginBottom="10dp"/>
+    <Button android:id="@+id/btn4" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="4. Random Color (2 Buttons)" app:layout_constraintTop_toBottomOf="@id/btn3" />
 
-    <Button
-        android:id="@+id/btnDialog5"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Advanced Color Dialog" />
+    <Button android:id="@+id/btn5" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="5. Advanced (3 Buttons)" app:layout_constraintTop_toBottomOf="@id/btn4" />
 
-</LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
