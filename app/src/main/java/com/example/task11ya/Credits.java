@@ -3,8 +3,6 @@ package com.example.task11ya;
 import android.os.Bundle;
 import androidx.appcompat.app.AppCompatActivity;
 
-import com.example.task11ya.R;
-
 /**
  * Credits Activity showing developer info.
  */
